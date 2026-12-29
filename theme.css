@@ -232,17 +232,4 @@ div.tag:hover {
 
 /* PERSONALIZAÇÕES DA VERSÃO PARA CELULAR */
 
-@media screen and (max-width: 768px) {
 
-    /* Cor do background no menu de opções */
-
-    .bg-default {
-        background-color: #1d1d1d;
-        /* insira sua cor personalizada aqui */
-    }
-
-    /* Cantos arredendados no menu de opções */
-    .rounded-md {
-        border-radius: 10px;
-    }
-}
