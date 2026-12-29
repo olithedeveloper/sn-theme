@@ -1,0 +1,18 @@
+{
+  "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
+  "name": "My theme",
+  "version": "1.0.0",
+  "description": "My theme theme for Standard Notes",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "main": "theme.css",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#ffac95",
+    "foreground_color": "#000000",
+    "border_color": "#3e445c"
+  },
+  "url": "https://olithedeveloper.github.io/sn-theme/theme.css",
+  "latest_url": "https://olithedeveloper.github.io/sn-theme/ext.json",
+  "download_url": "https://olithedeveloper.github.io/sn-theme/theme.zip"
+}
