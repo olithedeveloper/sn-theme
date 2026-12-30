@@ -1,3 +1,54 @@
+:root {
+  --sn-stylekit-theme-type: light;
+  --sn-stylekit-theme-name: darthnotes;
+  --sn-stylekit-background-color: #fffbef;
+  --sn-stylekit-foreground-color: #352b22;
+  --sn-stylekit-border-color: #dccfb7;
+  --sn-stylekit-shadow-color: #dccfb7;
+  --sn-stylekit-secondary-background-color: #f4ecd9;
+  --sn-stylekit-secondary-foreground-color: #352b22;
+  --sn-stylekit-secondary-border-color: #dccfb7;
+  --sn-stylekit-contrast-background-color: #e6d1bc;
+  --sn-stylekit-contrast-foreground-color: #352b22;
+  --sn-stylekit-contrast-border-color: #dccfb7;
+  --sn-stylekit-secondary-contrast-background-color: #e6d1bc;
+  --sn-stylekit-secondary-contrast-foreground-color: #352b22;
+  --sn-stylekit-secondary-contrast-border-color: #dccfb7;
+  --sn-stylekit-editor-background-color: #fffbef;
+  --sn-stylekit-editor-foreground-color: #504636;
+  --sn-stylekit-paragraph-text-color: #504636;
+  --sn-stylekit-editor-font-family: system-ui, sans-serif;
+  --sn-stylekit-general-border-radius: 5px;
+  --sn-stylekit-info-backdrop-color: #e6d1bc;
+  --sn-stylekit-input-border-color: #dccfb7;
+  --sn-stylekit-input-placeholder-color: #776e5f;
+  --sn-stylekit-scrollbar-thumb-color: #776e5f;
+  --sn-stylekit-passive-color-0: #776e5f;
+  --sn-stylekit-passive-color-1: #776e5f;
+  --sn-stylekit-passive-color-2: #963b17;
+  --sn-stylekit-passive-color-3: #dccfb7;
+  --sn-stylekit-passive-color-4: #e6d1bc;
+  --sn-stylekit-passive-color-5: #fffbef;
+  --sn-stylekit-neutral-color: #504636;
+  --sn-stylekit-neutral-contrast-color: #ffffff;
+  --sn-stylekit-info-color: #963b17;
+  --sn-stylekit-info-contrast-color: #ffffff;
+  --sn-stylekit-success-color: #15754e;
+  --sn-stylekit-success-contrast-color: #ffffff;
+  --sn-stylekit-warning-color: #995304;
+  --sn-stylekit-warning-contrast-color: #ffffff;
+  --sn-stylekit-danger-color: #b3263b;
+  --sn-stylekit-danger-contrast-color: #ffffff;
+  --navigation-item-selected-background-color: #e6d1bc;
+}
+
+#blocks-editor, #plain-editor, textarea#note-text-editor {
+  font-family: var(--sn-stylekit-editor-font-family);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Custom CSS */
 /* CONFIGURAÇÕES DO THEME BUILDER */
 
 :root {
@@ -19,7 +70,7 @@
     --sn-stylekit-editor-background-color: #171717;
     --sn-stylekit-editor-foreground-color: #b5b5b5;
     --sn-stylekit-paragraph-text-color: #b5b5b5;
-    --sn-stylekit-editor-font-family: Georgia, serif;
+    --sn-stylekit-editor-font-family: ui-monospace, "Courier New", monospace;
     --sn-stylekit-general-border-radius: 10px;
     --sn-stylekit-info-backdrop-color: #1d1d1d;
     --sn-stylekit-input-border-color: #333333;
@@ -56,31 +107,19 @@ textarea#note-text-editor {
 
 /* CONFIGURAÇÕES PERSONALIZADAS */
 
-/* 1 - FONTE PERSONALIZADA */
-
-:root {
-    --sn-stylekit-editor-font-family: "Google Sans", sans-serif;
-}
-
-/* --------------------------------------------------------------- */
-
-/* 2 - PAINEL ESQUERDO */
+/* 1 - PAINEL ESQUERDO */
 
 /* Espaçamento entre as opções do painel*/
 
-#navigation button.tag {
+#navigation .tag {
     margin-top: 5px;
     margin-bottom: 5px;
-    padding: 5px;
-}
-
-#navigation div.tag {
-    margin-top: 5px !important;
-    margin-bottom: 5px !important;
-    padding: 5px !important;
+    padding-top: 3px;
+    padding-bottom: 3px;
 }
 
 /* Espaçamento interno do painel*/
+
 #navigation,
 #navigation #navigation-content {
     padding-left: 5px;
@@ -112,12 +151,23 @@ textarea#note-text-editor {
     /* insira sua cor personalizada aqui */
 }
 
-/* Caixa de pesquisa do painel sem espaçamento */
+/* Esconde a opção de "Notas favoritas" */
+
+#navigation-content > section:first-of-type > div[tabindex="-1"] > button:nth-of-type(3) {
+    display: none !important;
+}
+
+/* Esconde a opção de "Notas arquivadas" */
+
+#navigation-content > section:first-of-type > div[tabindex="-1"] > button:nth-of-type(4) {
+    display: none !important;
+}
+
+/* Caixa de pesquisa do painel sem espaçamento (apenas no desktop)*/
 
 #navigation-content div.px-4 {
     padding-left: 0rem;
     padding-right: 0rem;
-
 }
 
 /* Fonte "Views" e "Tags" em caixa alta */
@@ -136,9 +186,19 @@ div.tag:hover {
     border-radius: 5px !important;
 }
 
+/* Mudança do cursor para "Ponteiro" nas subtags */
+
+.cursor-s-resize {
+    cursor: pointer;
+}
+
+.cursor-n-resize {
+    cursor: pointer;
+}
+
 /* --------------------------------------------------------------- */
 
-/* 3 - PAINEL CENTRAL */
+/* 2 - PAINEL CENTRAL */
 
 /* Espaçamento interno da lista de notas */
 
@@ -183,7 +243,7 @@ div.tag:hover {
 
 /* --------------------------------------------------------------- */
 
-/* 4 - PAINEL DO EDITOR DE NOTAS */
+/* 3 - PAINEL DO EDITOR DE NOTAS */
 
 /* Cor dos ícones do editor */
 
@@ -195,41 +255,54 @@ div.tag:hover {
 
 /* --------------------------------------------------------------- */
 
-/* 5 - PERSONALIZAÇÕES DA VERSÃO PARA DESKTOP */
+/* 4 - PERSONALIZAÇÕES DA VERSÃO PARA DESKTOP */
 
 @media screen and (min-width: 768px) {
 
     /* Painel esquerdo com espaçamento e bordas arredondadas */
 
     #navigation {
-        background-color: var(--navigation-column-background-color);
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid #333333;
+        margin: 10px !important;
+        border-radius: 10px !important;
+        border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
 
     /* Painel central com espaçamento e bordas arredondadas */
 
     #items-column {
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid #333333;
+        margin: 10px !important;
+        border-radius: 10px !important;
+        border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
 
     /* Painel do editor de notas com espaçamento e bordas arredondadas */
 
     #editor-column {
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid #333333;
+        margin: 10px !important;
+        border-radius: 10px !important;
+        border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
 }
 
 /* --------------------------------------------------------------- */
 
-/* PERSONALIZAÇÕES DA VERSÃO PARA CELULAR */
+/* 5 - PERSONALIZAÇÕES DA VERSÃO PARA CELULAR */
 
+@media screen and (max-width: 768px) {
 
+    /* Cor do background no menu de opções */
+
+    .bg-default {
+        background-color: #1d1d1d;
+        /* insira sua cor personalizada aqui */
+    }
+
+    /* Cantos arredendados no menu de opções */
+
+    .rounded-md {
+        border-radius: 10px;
+    }
+}
