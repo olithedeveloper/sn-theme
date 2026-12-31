@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
-  "name": "Lagoa Azul",
+  "name": "Dragon",
   "version": "1.0.0",
-  "description": "Lagoa Azul theme for Standard Notes",
+  "description": "Dragon theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#67def4",
-    "foreground_color": "#000000",
-    "border_color": "#33545e"
+    "background_color": "#5037b6",
+    "foreground_color": "#ffffff",
+    "border_color": "#cbd2e4"
   },
   "url": "https://olithedeveloper.github.io/sn-theme/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme/ext.json",
