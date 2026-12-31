@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
-  "name": "Bramble theme test",
+  "name": "Bramble Cool",
   "version": "1.0.0",
-  "description": "Bramble theme test theme for Standard Notes",
+  "description": "Bramble Cool theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
