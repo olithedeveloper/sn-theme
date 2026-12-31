@@ -1,6 +1,6 @@
 :root {
   --sn-stylekit-theme-type: light;
-  --sn-stylekit-theme-name: green-sleep;
+  --sn-stylekit-theme-name: green-camp;
   --sn-stylekit-background-color: #f5fbf5;
   --sn-stylekit-foreground-color: #163c32;
   --sn-stylekit-border-color: #c4d9ca;
@@ -17,8 +17,8 @@
   --sn-stylekit-editor-background-color: #f5fbf5;
   --sn-stylekit-editor-foreground-color: #284b40;
   --sn-stylekit-paragraph-text-color: #284b40;
-  --sn-stylekit-editor-font-family: Georgia, serif;
-  --sn-stylekit-general-border-radius: 15px;
+  --sn-stylekit-editor-font-family: system-ui, sans-serif;
+  --sn-stylekit-general-border-radius: 5px;
   --sn-stylekit-info-backdrop-color: #c2dcce;
   --sn-stylekit-input-border-color: #c4d9ca;
   --sn-stylekit-input-placeholder-color: #557268;
@@ -48,8 +48,8 @@
 
 #blocks-editor, #plain-editor, textarea#note-text-editor {
   font-family: var(--sn-stylekit-editor-font-family);
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 14px;
+  line-height: 1.65;
 }
 
 /* Custom CSS */
@@ -59,8 +59,10 @@
 
 /* Espaçamento interno do painel*/
 
-#navigation {
-    padding: 10px;
+#navigation,
+#navigation #navigation-content {
+    padding-left: 5px;
+    padding-right: 5px;
 }
 
 /* Espaçamento entre as opções do painel*/
@@ -125,12 +127,10 @@
 /* Hover sobre as "Views" e "Tags" para ficar com cantos arredondados */
 
 button.tag:hover {
-    border: 2px solid var(--sn-stylekit-contrast-background-color); 
     border-radius: 15px !important;
 }
 
 div.tag:hover {
-    border: 2px solid var(--sn-stylekit-contrast-background-color);
     border-radius: 15px !important;
 }
 
@@ -237,7 +237,3 @@ div.tag:hover {
         /* insira sua cor personalizada aqui */
     }
 }
-
-
-
-

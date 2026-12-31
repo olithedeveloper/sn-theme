@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
-  "name": "Green Sleep",
+  "name": "Green Camp",
   "version": "1.0.0",
-  "description": "Green Sleep theme for Standard Notes",
+  "description": "Green Camp theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
