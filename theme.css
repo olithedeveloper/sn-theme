@@ -214,6 +214,10 @@ div.tag:hover {
     /* insira sua cor personalizada aqui */
 }
 
+.note-view-options-buttons > button:nth-of-type(1) {
+    display: none;
+}
+
 /* --------------------------------------------------------------- */
 
 /* 4 - PERSONALIZAÇÕES DA VERSÃO PARA DESKTOP */
