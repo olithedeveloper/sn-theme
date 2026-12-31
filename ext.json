@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
-  "name": "Vai dar certo",
+  "name": "Lagoa Azul",
   "version": "1.0.0",
-  "description": "Vai dar certo theme for Standard Notes",
+  "description": "Lagoa Azul theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#ff9bc7",
+    "background_color": "#67def4",
     "foreground_color": "#000000",
-    "border_color": "#56394e"
+    "border_color": "#33545e"
   },
   "url": "https://olithedeveloper.github.io/sn-theme/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme/ext.json",
