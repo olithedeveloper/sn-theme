@@ -159,9 +159,8 @@ div.tag:hover {
 
 /* Tamanho da linha que separa a caixa de pesquisa da lista de notas */
 
-#items-column #items-title-bar .border-b {
-    border-bottom-width: 0px;
-    border-bottom: 1px solid var(--sn-stylekit-border-color);
+#items-title-bar.border-b {
+    border-bottom: 1px solid var(--sn-stylekit-border-color) !important;
     width: calc(100% - 20px);
     align-self: center;
 }
