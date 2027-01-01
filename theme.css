@@ -1,45 +1,45 @@
 :root {
-  --sn-stylekit-theme-type: light;
-  --sn-stylekit-theme-name: minimal-standard-notes;
-  --sn-stylekit-background-color: #ffffff;
-  --sn-stylekit-foreground-color: #19191c;
-  --sn-stylekit-border-color: #dfe1e4;
-  --sn-stylekit-shadow-color: #dfe1e4;
-  --sn-stylekit-secondary-background-color: #eeeff1;
-  --sn-stylekit-secondary-foreground-color: #19191c;
-  --sn-stylekit-secondary-border-color: #dfe1e4;
-  --sn-stylekit-contrast-background-color: #fdfdfd;
-  --sn-stylekit-contrast-foreground-color: #19191c;
-  --sn-stylekit-contrast-border-color: #dfe1e4;
-  --sn-stylekit-secondary-contrast-background-color: #fdfdfd;
-  --sn-stylekit-secondary-contrast-foreground-color: #19191c;
-  --sn-stylekit-secondary-contrast-border-color: #dfe1e4;
-  --sn-stylekit-editor-background-color: #ffffff;
-  --sn-stylekit-editor-foreground-color: #454545;
-  --sn-stylekit-paragraph-text-color: #454545;
+  --sn-stylekit-theme-type: dark;
+  --sn-stylekit-theme-name: like-a-stone;
+  --sn-stylekit-background-color: #212529;
+  --sn-stylekit-foreground-color: #f1f3f5;
+  --sn-stylekit-border-color: #343a40;
+  --sn-stylekit-shadow-color: #343a40;
+  --sn-stylekit-secondary-background-color: #1a1d20;
+  --sn-stylekit-secondary-foreground-color: #f1f3f5;
+  --sn-stylekit-secondary-border-color: #343a40;
+  --sn-stylekit-contrast-background-color: #343a40;
+  --sn-stylekit-contrast-foreground-color: #f1f3f5;
+  --sn-stylekit-contrast-border-color: #343a40;
+  --sn-stylekit-secondary-contrast-background-color: #343a40;
+  --sn-stylekit-secondary-contrast-foreground-color: #f1f3f5;
+  --sn-stylekit-secondary-contrast-border-color: #343a40;
+  --sn-stylekit-editor-background-color: #212529;
+  --sn-stylekit-editor-foreground-color: #dee2e6;
+  --sn-stylekit-paragraph-text-color: #dee2e6;
   --sn-stylekit-editor-font-family: system-ui, sans-serif;
-  --sn-stylekit-general-border-radius: 5px;
-  --sn-stylekit-info-backdrop-color: #fdfdfd;
-  --sn-stylekit-input-border-color: #dfe1e4;
-  --sn-stylekit-input-placeholder-color: #72767e;
-  --sn-stylekit-scrollbar-thumb-color: #72767e;
-  --sn-stylekit-passive-color-0: #72767e;
-  --sn-stylekit-passive-color-1: #72767e;
-  --sn-stylekit-passive-color-2: #086dd6;
-  --sn-stylekit-passive-color-3: #dfe1e4;
-  --sn-stylekit-passive-color-4: #fdfdfd;
-  --sn-stylekit-passive-color-5: #d6d6d6;
-  --sn-stylekit-neutral-color: #454545;
-  --sn-stylekit-neutral-contrast-color: #ffffff;
-  --sn-stylekit-info-color: #086dd6;
-  --sn-stylekit-info-contrast-color: #ffffff;
+  --sn-stylekit-general-border-radius: 10px;
+  --sn-stylekit-info-backdrop-color: #343a40;
+  --sn-stylekit-input-border-color: #343a40;
+  --sn-stylekit-input-placeholder-color: #868e96;
+  --sn-stylekit-scrollbar-thumb-color: #868e96;
+  --sn-stylekit-passive-color-0: #868e96;
+  --sn-stylekit-passive-color-1: #868e96;
+  --sn-stylekit-passive-color-2: #6c8ead;
+  --sn-stylekit-passive-color-3: #343a40;
+  --sn-stylekit-passive-color-4: #343a40;
+  --sn-stylekit-passive-color-5: #45484b;
+  --sn-stylekit-neutral-color: #dee2e6;
+  --sn-stylekit-neutral-contrast-color: #000000;
+  --sn-stylekit-info-color: #6c8ead;
+  --sn-stylekit-info-contrast-color: #000000;
   --sn-stylekit-success-color: #007662;
   --sn-stylekit-success-contrast-color: #ffffff;
   --sn-stylekit-warning-color: #ebad00;
   --sn-stylekit-warning-contrast-color: #000000;
   --sn-stylekit-danger-color: #cc2128;
   --sn-stylekit-danger-contrast-color: #ffffff;
-  --navigation-item-selected-background-color: #fdfdfd;
+  --navigation-item-selected-background-color: #343a40;
 }
 
 .content-list-item.selected {
@@ -48,8 +48,8 @@
 
 #blocks-editor, #plain-editor, textarea#note-text-editor {
   font-family: var(--sn-stylekit-editor-font-family);
-  font-size: 14px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 /* Custom CSS */
@@ -57,14 +57,33 @@
 
 /* 1 - PAINEL ESQUERDO */
 
-/* Espaçamento interno do painel*/
+/* Espaçamento interno do painel */
 
 #navigation #navigation-content {
     padding-left: 10px;
     padding-right: 10px;
 }
 
-/* Espaçamento entre as opções do painel*/
+/* Caixa de pesquisa sem espaçamento interno */
+
+#navigation-content div.px-4 {
+    padding-left: 0rem;
+    padding-right: 0rem;
+}
+
+/* Cantos arredondados da caixa de pesquisa */
+
+#navigation-content div.px-1 {
+    border-radius: 10px;
+}
+
+/* Esconde a borda que fica visível abaixo da barra de pesquisa */
+
+.after\:border-b::after {
+    border-bottom-width: 0px;
+}
+
+/* Preenchimento e espaçamento entre as opções do painel*/
 
 #navigation .tag {
     margin-top: 5px;
@@ -73,7 +92,14 @@
     padding-bottom: 3px;
 }
 
-/* Borda arredondada das opções do painel*/
+/* Borda quando uma opção do painel é selecionada */
+
+#navigation .tag.selected {
+    border: 1px solid var(--sn-stylekit-passive-color-2);
+    /* insira sua cor personalizada aqui */
+}
+
+/* Cantos arredondados das opções do painel */
 
 #navigation .tag:active,
 #navigation .tag.selected,
@@ -84,24 +110,37 @@
     border-radius: 10px;
 }
 
-/* Borda quando uma opção do painel é selecionada */
-
-#navigation .tag.selected {
-    border: 1px solid var(--sn-stylekit-passive-color-2);
-    /* insira sua cor personalizada aqui */
-}
-
-/* Esconde a borda que fica visível abaixo da barra de pesquisa */
-
-.after\:border-b::after {
-    border-bottom-width: 0px;
-}
-
-/* Cor referente ao número de notas de cada lista */
+/* Cor referente ao número de notas em cada "View" ou "Tag" */
 
 #navigation .tag.selected>.tag-info .count {
     color: var(--sn-stylekit-passive-color-2);
     /* insira sua cor personalizada aqui */
+}
+
+/* Fonte dos textos identificados como "Views" e "Tags" em caixa alta */
+
+#navigation .section-title-bar {
+    text-transform: uppercase;
+}
+
+/* As "Views" e "Tags" ficam com cantos arredondados quando o cursor passa por cima */
+
+button.tag:hover {
+    border-radius: 10px !important;
+}
+
+div.tag:hover {
+    border-radius: 10px !important;
+}
+
+/* Mudança do cursor para "Ponteiro" ao clicar para abrir tags aninhadas */
+
+.cursor-s-resize {
+    cursor: pointer;
+}
+
+.cursor-n-resize {
+    cursor: pointer;
 }
 
 /* Esconde a opção de "Notas favoritas" */
@@ -116,45 +155,6 @@
     display: none !important;
 }
 
-/* Caixa de pesquisa do painel sem espaçamento */
-
-#navigation-content div.px-4 {
-    padding-left: 0rem;
-    padding-right: 0rem;
-}
-
-/* Arredondamento da caixa de pesquisa */
-
-#navigation-content div.px-1 {
-    border-radius: 10px;
-}
-
-/* Fonte dos textos identificados como "Views" e "Tags" em caixa alta */
-
-#navigation .section-title-bar {
-    text-transform: uppercase;
-}
-
-/* Hover sobre as "Views" e "Tags" para ficar com cantos arredondados */
-
-button.tag:hover {
-    border-radius: 10px !important;
-}
-
-div.tag:hover {
-    border-radius: 10px !important;
-}
-
-/* Mudança do cursor para "Ponteiro" nas subtags */
-
-.cursor-s-resize {
-    cursor: pointer;
-}
-
-.cursor-n-resize {
-    cursor: pointer;
-}
-
 /* --------------------------------------------------------------- */
 
 /* 2 - PAINEL CENTRAL */
@@ -165,19 +165,19 @@ div.tag:hover {
     padding: 10px;
 }
 
-/* Esconder linha que separa a caixa de pesquisa da lista de notas */
-
-#items-title-bar.border-b {
-    border-bottom-width: 0px;
-}
-
-/* Arredondamento da caixa de pesquisa */
+/* Cantos arredondados da caixa de pesquisa */
 
 #items-title-bar #items-title-bar-container .px-1 {
     border-radius: 10px;
 }
 
-/* Borda ao redor de cada nota da lista */
+/* Esconde uma linha que separa a caixa de pesquisa da lista de notas */
+
+#items-title-bar.border-b {
+    border-bottom-width: 0px;
+}
+
+/* Borda em cada nota da lista */
 
 #items-column .content-list-item {
     margin-bottom: 10px;
@@ -186,7 +186,7 @@ div.tag:hover {
     /* insira sua cor personalizada aqui */
 }
 
-/* Borda em volta da nota selecionada */
+/* Borda com cor de destaque na nota selecionada */
 
 #notes-scrollable .content-list-item.selected {
     border: 1px solid var(--sn-stylekit-passive-color-2);
@@ -199,13 +199,13 @@ div.tag:hover {
     border-radius: 10px;
 }
 
-/* Cantos arredondados da nota quando faz hover */
+/* Cantos arredondados na nota quando passa o cursor por cima */
 
 #items-column .content-list-item:hover {
     border-radius: 10px;
 }
 
-/* Retirar linha que separa cada nota da lista */
+/* Retira uma linha que separa cada nota da lista */
 
 #items-column .content-list-item .border-b {
     border-bottom-width: 0px;
@@ -224,6 +224,7 @@ div.tag:hover {
 }
 
 /* Esconde a opção "Linked items panel" */
+
 #editor-column .section.editor #editor-title-bar .note-view-options-buttons>button:nth-of-type(1) {
     display: none !important;
 }
