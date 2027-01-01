@@ -1,6 +1,6 @@
 :root {
   --sn-stylekit-theme-type: dark;
-  --sn-stylekit-theme-name: like-a-stone;
+  --sn-stylekit-theme-name: like-a-stone-2;
   --sn-stylekit-background-color: #212529;
   --sn-stylekit-foreground-color: #f1f3f5;
   --sn-stylekit-border-color: #343a40;
@@ -250,7 +250,7 @@ div.tag:hover {
     /* Painel esquerdo com espaçamento e bordas arredondadas */
 
     #navigation {
-        margin: 10px !important;
+        margin: 10px 5px 10px 10px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
@@ -260,7 +260,7 @@ div.tag:hover {
     /* Painel central com espaçamento e bordas arredondadas */
 
     #items-column {
-        margin: 10px !important;
+        margin: 10px 5px 10px 5px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
@@ -270,7 +270,7 @@ div.tag:hover {
     /* Painel do editor de notas com espaçamento e bordas arredondadas */
 
     #editor-column {
-        margin: 10px !important;
+        margin: 10px 10px 10px 5px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
