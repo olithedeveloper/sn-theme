@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
-  "name": "Alguma coisa",
+  "name": "Um tema bonito",
   "version": "1.0.0",
-  "description": "Alguma coisa theme for Standard Notes",
+  "description": "Um tema bonito theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#ffac95",
-    "foreground_color": "#000000",
-    "border_color": "#3e445c"
+    "background_color": "#5037b6",
+    "foreground_color": "#ffffff",
+    "border_color": "#cbd2e4"
   },
   "url": "https://olithedeveloper.github.io/sn-theme/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme/ext.json",
