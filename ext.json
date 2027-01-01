@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.d90b766ba0e21dd2ece02ebf",
-  "name": "Modern Standard Notes",
+  "name": "Minimal Standard Notes",
   "version": "1.0.0",
-  "description": "Modern Standard Notes theme for Standard Notes",
+  "description": "Minimal Standard Notes theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",

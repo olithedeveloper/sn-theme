@@ -1,6 +1,6 @@
 :root {
   --sn-stylekit-theme-type: light;
-  --sn-stylekit-theme-name: modern-standard-notes;
+  --sn-stylekit-theme-name: minimal-standard-notes;
   --sn-stylekit-background-color: #ffffff;
   --sn-stylekit-foreground-color: #19191c;
   --sn-stylekit-border-color: #dfe1e4;
@@ -87,18 +87,14 @@
 /* Borda quando uma opção do painel é selecionada */
 
 #navigation .tag.selected {
-
     border: 1px solid var(--sn-stylekit-passive-color-2);
-
-    /*box-shadow: inset 2px 0 0 var(--sn-stylekit-passive-color-2);*/
-    /*border: 2px solid var(--sn-stylekit-passive-color-2);*/
     /* insira sua cor personalizada aqui */
 }
 
 /* Esconde a borda que fica visível abaixo da barra de pesquisa */
 
 .after\:border-b::after {
-  border-bottom-width: 0px;
+    border-bottom-width: 0px;
 }
 
 /* Cor referente ao número de notas de cada lista */
@@ -178,34 +174,22 @@ div.tag:hover {
 /* Arredondamento da caixa de pesquisa */
 
 #items-title-bar #items-title-bar-container .px-1 {
-  border-radius: 10px;
+    border-radius: 10px;
 }
 
 /* Borda ao redor de cada nota da lista */
 
 #items-column .content-list-item {
-
-
-
-    margin-top: 5px;
-    margin-bottom: 5px;
-
-
-    border: 1px solid var(--sn-stylekit-border-color);
-
-    /*border: 1px solid var(--sn-stylekit-border-color);*/
+    margin-bottom: 10px;
     border-radius: 10px;
+    border: 1px solid var(--sn-stylekit-border-color);
     /* insira sua cor personalizada aqui */
 }
 
 /* Borda em volta da nota selecionada */
 
 #notes-scrollable .content-list-item.selected {
-
-
     border: 1px solid var(--sn-stylekit-passive-color-2);
-    /*border-inline: 3px 3px solid var(--sn-stylekit-passive-color-2);*/
-    /*border: 2px solid var(--sn-stylekit-passive-color-2);*/
     /* insira sua cor personalizada aqui */
 }
 
@@ -265,7 +249,7 @@ div.tag:hover {
     /* Painel esquerdo com espaçamento e bordas arredondadas */
 
     #navigation {
-        margin: 5px !important;
+        margin: 10px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
@@ -275,7 +259,7 @@ div.tag:hover {
     /* Painel central com espaçamento e bordas arredondadas */
 
     #items-column {
-        margin: 5px !important;
+        margin: 10px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
@@ -285,32 +269,10 @@ div.tag:hover {
     /* Painel do editor de notas com espaçamento e bordas arredondadas */
 
     #editor-column {
-        margin: 5px !important;
+        margin: 10px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
         /* insira sua cor personalizada aqui */
-    }
-}
-
-/* --------------------------------------------------------------- */
-
-/* 5 - PERSONALIZAÇÕES DA VERSÃO PARA CELULAR */
-
-/* Observação: não precisa inserir no tema, pois esse BUG foi resolvido na criador de temas. Irei deixar apenas como referência. */
-
-@media screen and (max-width: 768px) {
-
-    /* Cor do background no menu de opções */
-
-    .bg-default {
-        background-color: var(--sn-stylekit-contrast-background-color);
-        /* insira sua cor personalizada aqui */
-    }
-
-    /* Cantos arredendados no menu de opções */
-
-    .rounded-md {
-        border-radius: 10px;
     }
 }
